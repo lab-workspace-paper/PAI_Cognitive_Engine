@@ -1,0 +1,218 @@
+[
+    {
+        "timestamp": "2026-05-06T15:47:55.934597",
+        "metrics": {
+            "q_id": "2-1",
+            "answer": "무관심",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:48:01.004934",
+        "metrics": {
+            "q_id": "2-2",
+            "answer": "수줍음",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:48:02.443090",
+        "metrics": {
+            "q_id": "2-3",
+            "answer": "긴장",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:48:03.525196",
+        "metrics": {
+            "q_id": "2-4",
+            "answer": "공포",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T16:07:51.999424",
+        "metrics": {
+            "q_id": "2-1",
+            "answer": "무관심",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T16:07:52.877077",
+        "metrics": {
+            "q_id": "2-2",
+            "answer": "수줍음",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T16:07:53.657988",
+        "metrics": {
+            "q_id": "2-3",
+            "answer": "긴장",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T16:07:54.470818",
+        "metrics": {
+            "q_id": "2-4",
+            "answer": "공포",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T18:49:00.936558",
+        "metrics": {
+            "q_id": "2-1",
+            "answer": "무관심",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T18:49:02.247055",
+        "metrics": {
+            "q_id": "2-2",
+            "answer": "수줍음",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T18:49:03.090798",
+        "metrics": {
+            "q_id": "2-3",
+            "answer": "긴장",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T18:49:03.917107",
+        "metrics": {
+            "q_id": "2-4",
+            "answer": "공포",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T11:25:13.242889",
+        "metrics": {
+            "q_id": "2-1",
+            "answer": "무관심",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T11:25:14.158780",
+        "metrics": {
+            "q_id": "2-2",
+            "answer": "수줍음",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T11:25:15.173584",
+        "metrics": {
+            "q_id": "2-3",
+            "answer": "긴장",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T11:25:16.048246",
+        "metrics": {
+            "q_id": "2-4",
+            "answer": "공포",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:08:16.888881",
+        "metrics": {
+            "q_id": "2-1",
+            "answer": "무관심",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:08:17.768529",
+        "metrics": {
+            "q_id": "2-2",
+            "answer": "수줍음",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:08:18.571385",
+        "metrics": {
+            "q_id": "2-3",
+            "answer": "긴장",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:08:19.424104",
+        "metrics": {
+            "q_id": "2-4",
+            "answer": "공포",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:30:35.773980",
+        "metrics": {
+            "q_id": "2-1",
+            "answer": "무관심",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:30:36.907946",
+        "metrics": {
+            "q_id": "2-2",
+            "answer": "수줍음",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:30:38.322059",
+        "metrics": {
+            "q_id": "2-3",
+            "answer": "긴장",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:30:39.249579",
+        "metrics": {
+            "q_id": "2-4",
+            "answer": "공포",
+            "환산점수": 100.0,
+            "step": "EMOTION"
+        }
+    }
+]

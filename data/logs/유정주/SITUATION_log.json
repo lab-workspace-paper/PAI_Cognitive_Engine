@@ -1,0 +1,791 @@
+[
+    {
+        "timestamp": "2026-05-01T20:45:21.889567",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 10.92
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:23:05.431974",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 5.46
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:31:30.791452",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 9.51
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:38:44.264960",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 6.72
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:46:07.889900",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 6.39
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:54:48.478800",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 5.87
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:18:46.499625",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.81
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:35:41.241678",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.74
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:47:35.841043",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 4.19
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:03:40.307118",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 4.79
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:08:37.817464",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 4.69
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:18:56.986853",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.89
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:06:32.366999",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.92
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:31:36.465776",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.98
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:45:55.256336",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 5.64
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:39:48.039006",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:39:49.230821",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:39:50.256079",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:39:51.750087",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:40:24.949337",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:40:25.932709",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:40:26.778449",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:40:27.572327",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:30:18.220265",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:30:19.323314",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:30:20.481219",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:30:21.409738",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:40:39.579497",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:40:41.742711",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:40:43.060194",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:40:44.347748",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:06:09.660015",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:06:10.497776",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:06:11.239231",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:06:11.986235",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:16:45.818837",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:16:47.184185",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:16:48.566541",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:16:49.575844",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:31:37.975219",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:31:39.010452",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:31:39.859182",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:31:40.784707",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:35:55.908329",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:35:56.906659",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:35:58.020732",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:35:58.915339",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:42:35.585674",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:42:36.487264",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:42:37.431740",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:42:38.289448",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T11:42:29.126943",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T11:42:29.963707",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T11:42:30.818421",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T11:42:31.742949",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T12:31:14.550974",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T12:31:15.414664",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T12:31:16.181614",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T12:31:16.943578",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:38:01.253239",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:38:02.186745",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:38:03.099303",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:38:04.052754",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:51:35.747668",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:51:36.662222",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:51:37.470064",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:51:38.292863",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T15:00:44.588279",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T15:00:45.936673",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T15:00:47.109548",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-05T15:00:48.164726",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:29:14.828036",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:29:15.780064",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:29:16.620816",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:29:17.553324",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:47:44.705814",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:47:45.731074",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:47:47.164243",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:47:48.363038",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T19:23:14.058819",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T19:23:15.102029",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T19:23:16.078419",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-06T19:23:17.103678",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:20:34.640180",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:20:35.533792",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:20:36.814368",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:20:37.813696",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:33:36.815107",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "조용히 해달라고 부탁한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:33:38.227332",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:33:39.160838",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "괜찮다고 다독이며 닦는다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:33:40.058437",
+        "metrics": {
+            "q_id": "2-8",
+            "answer": "의견을 끝까지 듣고 완곡히 제안한다",
+            "환산점수": 100.0,
+            "step": "SITUATION"
+        }
+    }
+]

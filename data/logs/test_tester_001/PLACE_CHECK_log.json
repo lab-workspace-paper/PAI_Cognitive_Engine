@@ -1,0 +1,13 @@
+[
+    {
+        "timestamp": "2026-05-02T22:00:06.420780",
+        "metrics": {
+            "domain": "orientation",
+            "sub_game": "place_type_check",
+            "score": 1,
+            "response": "우리 집",
+            "latency": 5.64,
+            "timestamp": "2026-05-02 22:00:04"
+        }
+    }
+]

@@ -1,0 +1,28 @@
+[
+    {
+        "timestamp": "2026-05-03T17:21:23.819581",
+        "metrics": {
+            "domain": "orientation",
+            "sub_game": "day_check",
+            "score": 1,
+            "latency": 5.18,
+            "timestamp": "2026-05-03 17:21:21"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T17:38:36.328438",
+        "metrics": {
+            "단계": "DAY_CHECK",
+            "원점수": 0,
+            "환산점수": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-05-03T17:54:01.192568",
+        "metrics": {
+            "단계": "DAY_CHECK",
+            "원점수": 1,
+            "환산점수": 25.0
+        }
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "timestamp": "2026-05-02T18:39:38.652089",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 13.06
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:48:56.063514",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.91
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:55:44.392450",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 14.54
+        }
+    }
+]

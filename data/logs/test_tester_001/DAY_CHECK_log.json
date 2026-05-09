@@ -1,0 +1,12 @@
+[
+    {
+        "timestamp": "2026-05-02T22:00:38.815783",
+        "metrics": {
+            "domain": "orientation",
+            "sub_game": "day_check",
+            "score": 1,
+            "latency": 14.67,
+            "timestamp": "2026-05-02 22:00:36"
+        }
+    }
+]

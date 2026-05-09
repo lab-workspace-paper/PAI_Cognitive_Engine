@@ -1,0 +1,65 @@
+[
+    {
+        "timestamp": "2026-05-02T18:36:59.713804",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 11.16
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:37:03.179267",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.4
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:37:06.571126",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.3
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:44:16.847608",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 9.5
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:44:20.830182",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.9
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:44:24.972718",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 4.06
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:52:24.046677",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.31
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:52:27.561451",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.42
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:52:30.952974",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.3
+        }
+    }
+]

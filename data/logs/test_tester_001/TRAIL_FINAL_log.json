@@ -1,0 +1,17 @@
+[
+    {
+        "timestamp": "2026-05-02T22:21:09.129519",
+        "metrics": {
+            "is_correct": true,
+            "score": 1
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:32:22.152435",
+        "metrics": {
+            "step": "TRAIL",
+            "is_correct": true,
+            "score": 1
+        }
+    }
+]

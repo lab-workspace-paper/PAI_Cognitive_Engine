@@ -1,0 +1,29 @@
+[
+    {
+        "timestamp": "2026-05-03T17:21:15.985010",
+        "metrics": {
+            "domain": "orientation",
+            "sub_game": "floor_check",
+            "score": 1,
+            "response": "1층",
+            "latency": 3.94,
+            "timestamp": "2026-05-03 17:21:14"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T17:38:29.597431",
+        "metrics": {
+            "단계": "FLOOR_CHECK",
+            "원점수": 0,
+            "환산점수": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-05-03T17:53:54.341880",
+        "metrics": {
+            "단계": "FLOOR_CHECK",
+            "원점수": 1,
+            "환산점수": 10.0
+        }
+    }
+]

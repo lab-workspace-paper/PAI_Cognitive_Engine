@@ -1,0 +1,10 @@
+[
+    {
+        "timestamp": "2026-05-02T22:11:12.515116",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 16.96,
+            "score": 3
+        }
+    }
+]

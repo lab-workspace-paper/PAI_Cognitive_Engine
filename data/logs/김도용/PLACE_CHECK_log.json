@@ -1,0 +1,71 @@
+[
+    {
+        "timestamp": "2026-05-02T18:36:20.253240",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 111.13
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:43:40.406925",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 9.18
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:51:48.859980",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 9.51
+        }
+    },
+    {
+        "timestamp": "2026-05-05T18:25:36.144769",
+        "metrics": {
+            "단계": "PLACE_CHECK",
+            "원점수": 1,
+            "환산점수": 10.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T19:32:48.999939",
+        "metrics": {
+            "단계": "PLACE_CHECK",
+            "원점수": 1,
+            "환산점수": 10.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T21:30:22.505636",
+        "metrics": {
+            "단계": "PLACE_CHECK",
+            "원점수": 1,
+            "환산점수": 10.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T21:35:35.249988",
+        "metrics": {
+            "단계": "PLACE_CHECK",
+            "원점수": 1,
+            "환산점수": 10.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:56:27.314537",
+        "metrics": {
+            "단계": "PLACE_CHECK",
+            "원점수": 1,
+            "환산점수": 10.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:37:01.429493",
+        "metrics": {
+            "단계": "PLACE_CHECK",
+            "원점수": 1,
+            "환산점수": 10.0
+        }
+    }
+]

@@ -1,0 +1,28 @@
+[
+    {
+        "timestamp": "2026-05-03T17:20:56.328557",
+        "metrics": {
+            "domain": "orientation",
+            "sub_game": "season_check",
+            "score": 1,
+            "latency": 2.62,
+            "timestamp": "2026-05-03 17:20:53"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T17:38:12.209913",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 0,
+            "환산점수": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-05-03T17:53:32.775537",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    }
+]

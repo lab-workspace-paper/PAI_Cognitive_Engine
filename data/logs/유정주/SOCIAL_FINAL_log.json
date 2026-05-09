@@ -1,0 +1,107 @@
+[
+    {
+        "timestamp": "2026-05-01T20:45:22.014034",
+        "metrics": {
+            "total_score": 20,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:23:05.587623",
+        "metrics": {
+            "total_score": 33.62,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:31:30.969511",
+        "metrics": {
+            "total_score": 21.47,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:38:44.415224",
+        "metrics": {
+            "total_score": 29.84,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:46:08.044952",
+        "metrics": {
+            "total_score": 36.29,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:54:48.701934",
+        "metrics": {
+            "total_score": 35.75,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:18:46.672754",
+        "metrics": {
+            "total_score": 49.4,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:35:41.408020",
+        "metrics": {
+            "total_score": 52.13,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:47:36.012611",
+        "metrics": {
+            "total_score": 44.42,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:03:40.521109",
+        "metrics": {
+            "total_score": 42.74,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:08:37.983494",
+        "metrics": {
+            "total_score": 43.91,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:18:57.127124",
+        "metrics": {
+            "total_score": 38.33,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:06:32.614337",
+        "metrics": {
+            "total_score": 44.12,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:31:36.654418",
+        "metrics": {
+            "total_score": 38.06,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:45:55.375389",
+        "metrics": {
+            "total_score": 33.08,
+            "max_possible": 90
+        }
+    }
+]

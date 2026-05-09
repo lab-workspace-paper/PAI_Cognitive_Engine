@@ -1,0 +1,23 @@
+{
+    "26bdbd2a-03ad-442b-b621-f64347687bb0": {
+        "country": "한국",
+        "region": "경기",
+        "gender": "여성",
+        "birth_year": 1980,
+        "education": "고졸"
+    },
+    "64307b5b-ae37-4a42-8c92-15351cf0191e": {
+        "country": "일본",
+        "region": "서울",
+        "gender": "남성",
+        "birth_year": 1980,
+        "education": "중졸 이하"
+    },
+    "2dfcd529-51ca-4631-8ac8-bd12cd5c4876": {
+        "country": "한국",
+        "region": "서울",
+        "gender": "남성",
+        "birth_year": 1980,
+        "education": "중졸 이하"
+    }
+}

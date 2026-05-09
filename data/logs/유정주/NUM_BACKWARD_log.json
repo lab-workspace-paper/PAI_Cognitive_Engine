@@ -1,0 +1,205 @@
+[
+    {
+        "timestamp": "2026-05-01T15:10:05.798260",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 17.27
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:23:22.634110",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.77
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:35:30.154104",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 17.68
+        }
+    },
+    {
+        "timestamp": "2026-05-01T18:21:17.710414",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 16.34
+        }
+    },
+    {
+        "timestamp": "2026-05-01T20:22:20.716731",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 50.27
+        }
+    },
+    {
+        "timestamp": "2026-05-01T20:43:17.720977",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 14.95
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:18:24.073206",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 18.27
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:00:14.138835",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.1
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:13:03.455124",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.21
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:22:15.637356",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 14.71
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:35:36.983484",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.83
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:45:51.168743",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.58
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:54:34.171637",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.56
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:10:20.861428",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.99
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:20:59.024956",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 16.15
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:29:50.004167",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 16.37
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:36:47.302060",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 14.92
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:44:28.519807",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 14.26
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:53:16.992992",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.11
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:02:58.621984",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.46
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:25:19.875988",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.43
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:43:14.560232",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.72
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:01:55.177107",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 17.32
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:06:29.669544",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 10.9
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:15:02.072256",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 20.52
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:04:56.470950",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 18.49
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:21:03.747064",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 15.5
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:29:33.006856",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 13.91
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:43:34.634447",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 16.66
+        }
+    }
+]

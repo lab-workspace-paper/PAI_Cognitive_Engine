@@ -1,0 +1,67 @@
+[
+    {
+        "timestamp": "2026-05-02T22:38:37.525481",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 19.55
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:39:41.532968",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 40.68
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:52:40.399977",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 140.18
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:14:48.196456",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 19.77,
+            "cognitive_score": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:34:59.461257",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "같이 소리 지른다",
+            "score": 0.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:35:03.731840",
+        "metrics": {
+            "q_id": "2-6",
+            "answer": "잘 어울린다고 칭찬해준다",
+            "score": 1.0,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:35:07.489794",
+        "metrics": {
+            "q_id": "2-7",
+            "answer": "물값을 깎아달라고 한다",
+            "score": 0.3,
+            "step": "SITUATION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:36:16.440476",
+        "metrics": {
+            "q_id": "2-5",
+            "answer": "무시하고 잠을 잔다",
+            "score": 0.5,
+            "step": "SITUATION"
+        }
+    }
+]

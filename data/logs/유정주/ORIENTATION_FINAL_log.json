@@ -1,0 +1,261 @@
+[
+    {
+        "timestamp": "2026-05-01T15:09:29.189131",
+        "metrics": {
+            "total_score": 95.64,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:22:41.266820",
+        "metrics": {
+            "total_score": 102.84,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:34:19.258026",
+        "metrics": {
+            "total_score": 89.94,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:44:03.094685",
+        "metrics": {
+            "total_score": 97.32,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-01T18:16:37.143154",
+        "metrics": {
+            "total_score": 118.11,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-01T18:20:30.222290",
+        "metrics": {
+            "total_score": 100.08,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-01T20:12:03.987132",
+        "metrics": {
+            "total_score": 99.96,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-01T20:38:40.928546",
+        "metrics": {
+            "total_score": 101.16,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-01T23:45:55.156542",
+        "metrics": {
+            "total_score": 84.93,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T00:03:05.556577",
+        "metrics": {
+            "total_score": 95.37,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T00:22:54.512993",
+        "metrics": {
+            "total_score": 101.43,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:10:00.886989",
+        "metrics": {
+            "total_score": 86.52,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:16:59.697385",
+        "metrics": {
+            "total_score": 94.59,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:21:39.244415",
+        "metrics": {
+            "total_score": 93.9,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:26:50.278207",
+        "metrics": {
+            "total_score": 81.81,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:59:27.832277",
+        "metrics": {
+            "total_score": 80.01,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:12:20.271702",
+        "metrics": {
+            "total_score": 99.9,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:21:31.614835",
+        "metrics": {
+            "total_score": 99.0,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:34:51.277973",
+        "metrics": {
+            "total_score": 86.28,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:45:08.297197",
+        "metrics": {
+            "total_score": 102.21,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:53:52.806117",
+        "metrics": {
+            "total_score": 85.11,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:09:39.866109",
+        "metrics": {
+            "total_score": 81.78,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:20:15.176697",
+        "metrics": {
+            "total_score": 85.32,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:29:09.713022",
+        "metrics": {
+            "total_score": 96.42,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:36:07.228044",
+        "metrics": {
+            "total_score": 98.43,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:43:49.174550",
+        "metrics": {
+            "total_score": 90.42,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:52:36.064895",
+        "metrics": {
+            "total_score": 97.38,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:02:18.564852",
+        "metrics": {
+            "total_score": 98.58,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:24:36.576237",
+        "metrics": {
+            "total_score": 98.16,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:42:23.915426",
+        "metrics": {
+            "total_score": 99.6,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:01:10.291544",
+        "metrics": {
+            "total_score": 85.8,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:05:57.462818",
+        "metrics": {
+            "total_score": 159.69,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:14:15.704942",
+        "metrics": {
+            "total_score": 89.16,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:04:12.006528",
+        "metrics": {
+            "total_score": 86.55,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:20:21.008790",
+        "metrics": {
+            "total_score": 87.18,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:28:54.485795",
+        "metrics": {
+            "total_score": 89.01,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:42:46.791002",
+        "metrics": {
+            "total_score": 98.85,
+            "max_possible": 90
+        }
+    }
+]

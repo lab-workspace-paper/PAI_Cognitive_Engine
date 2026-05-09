@@ -1,0 +1,977 @@
+[
+    {
+        "timestamp": "2026-05-01T15:01:31.029698",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 4.48
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:06:11.676279",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.8
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:08:56.443791",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.0
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:22:10.110267",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 6.41
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:33:35.350454",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.13
+        }
+    },
+    {
+        "timestamp": "2026-05-01T15:43:31.326459",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.26
+        }
+    },
+    {
+        "timestamp": "2026-05-01T18:16:10.543057",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.26
+        }
+    },
+    {
+        "timestamp": "2026-05-01T18:19:58.060185",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.46
+        }
+    },
+    {
+        "timestamp": "2026-05-01T18:39:27.342280",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 6.73
+        }
+    },
+    {
+        "timestamp": "2026-05-01T20:11:29.771027",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.77
+        }
+    },
+    {
+        "timestamp": "2026-05-01T20:33:40.533223",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.43
+        }
+    },
+    {
+        "timestamp": "2026-05-01T20:38:09.652338",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.74
+        }
+    },
+    {
+        "timestamp": "2026-05-01T23:45:20.520233",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.93
+        }
+    },
+    {
+        "timestamp": "2026-05-02T00:02:33.419348",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.0
+        }
+    },
+    {
+        "timestamp": "2026-05-02T00:22:22.236417",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.93
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:09:24.682345",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 9.0
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:16:29.023686",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.26
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:21:06.524439",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.83
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:26:13.139160",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.96
+        }
+    },
+    {
+        "timestamp": "2026-05-02T11:58:49.930190",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.62
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:11:49.576308",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.93
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:21:01.479949",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.79
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:34:15.005848",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.91
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:44:37.321391",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 6.43
+        }
+    },
+    {
+        "timestamp": "2026-05-02T12:53:15.711114",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.91
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:09:05.149817",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 11.59
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:19:40.497282",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.36
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:28:37.838954",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.23
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:35:35.769076",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.0
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:43:14.098801",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.5
+        }
+    },
+    {
+        "timestamp": "2026-05-02T13:52:05.223534",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.21
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:01:46.687457",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.79
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:24:04.446086",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.59
+        }
+    },
+    {
+        "timestamp": "2026-05-02T14:41:51.286910",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.27
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:00:35.567081",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.67
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:05:40.063454",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 4.23
+        }
+    },
+    {
+        "timestamp": "2026-05-02T19:13:42.680607",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 9.0
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:03:37.071345",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.46
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:19:47.484823",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 23.28
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:28:20.241719",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 8.41
+        }
+    },
+    {
+        "timestamp": "2026-05-02T20:42:14.854145",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 7.62
+        }
+    },
+    {
+        "timestamp": "2026-05-04T09:56:53.104892",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:08:19.957785",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-04T10:36:48.202745",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:27:37.463002",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-04T17:37:47.336318",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:03:44.575130",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:14:26.306310",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-04T21:29:11.901073",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:33:23.350836",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:40:51.347562",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:50:00.086863",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T10:57:55.344414",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T11:39:28.364465",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T12:28:31.500954",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T12:32:30.496581",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:21:02.229694",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:28:10.585016",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:35:32.009038",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:48:58.390238",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T14:57:34.962855",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T15:03:44.118112",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T16:12:59.269705",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T18:26:29.318887",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T18:39:17.098826",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T18:46:15.280639",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T18:55:46.822468",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T19:04:02.675982",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T19:06:08.016272",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T19:21:11.363040",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T19:37:46.439398",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T20:38:51.540190",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T20:45:46.218257",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T20:53:19.551280",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T20:59:47.621047",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T21:06:54.161180",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T21:28:21.000611",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T21:41:36.934122",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T21:47:02.852884",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T22:04:40.040814",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T22:10:50.958787",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T22:18:12.039351",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-05T22:23:14.666573",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:26:42.837888",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:33:22.011878",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:42:53.396898",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:48:23.252489",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T13:56:05.402308",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T14:05:09.394649",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T14:11:36.778199",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T14:21:41.302240",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T14:36:34.336708",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:11:59.194851",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:16:23.387358",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:23:11.850255",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:23:14.513138",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T15:27:30.738527",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T16:12:41.551148",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T18:40:33.279771",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T18:53:50.646202",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-06T19:19:12.993956",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-07T12:53:04.785057",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-07T13:10:15.877707",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-07T13:30:04.288957",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-07T13:45:28.282775",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-07T13:53:29.286919",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-07T13:57:53.416149",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-07T14:06:19.528196",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-07T14:12:19.413279",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T10:42:11.854659",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T10:49:12.666111",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T11:04:11.755211",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T11:10:47.919050",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:10:45.115958",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:17:25.025855",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T12:29:37.598572",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T20:25:56.515020",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-08T21:08:40.440611",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T10:22:20.776936",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T11:11:23.960539",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T11:57:51.788468",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T12:50:25.727897",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T13:02:29.465870",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T13:22:22.652706",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T14:34:32.495967",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T14:53:14.970783",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    },
+    {
+        "timestamp": "2026-05-09T15:15:38.105405",
+        "metrics": {
+            "단계": "SEASON_CHECK",
+            "원점수": 1,
+            "환산점수": 15.0
+        }
+    }
+]

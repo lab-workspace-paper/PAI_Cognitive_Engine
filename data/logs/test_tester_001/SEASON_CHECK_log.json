@@ -1,0 +1,12 @@
+[
+    {
+        "timestamp": "2026-05-02T21:59:51.525979",
+        "metrics": {
+            "domain": "orientation",
+            "sub_game": "season_check",
+            "score": 1,
+            "latency": 5.84,
+            "timestamp": "2026-05-02 21:59:49"
+        }
+    }
+]

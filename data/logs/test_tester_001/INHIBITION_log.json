@@ -1,0 +1,42 @@
+[
+    {
+        "timestamp": "2026-05-02T22:16:18.222726",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 5.37,
+            "score": 3
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:16:25.257485",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 6.96,
+            "score": 3
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:16:30.834759",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 5.49,
+            "score": 3
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:16:34.746867",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 3.81,
+            "score": 3
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:16:41.437567",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 6.57,
+            "score": 3
+        }
+    }
+]

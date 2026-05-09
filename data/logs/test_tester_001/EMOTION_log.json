@@ -1,0 +1,143 @@
+[
+    {
+        "timestamp": "2026-05-02T22:38:17.886396",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 14.63
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:39:00.720252",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 14.16
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:50:20.081742",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 18.66
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:53:05.886446",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 12.33
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:54:21.854722",
+        "metrics": {
+            "step": "EMOTION",
+            "is_correct": true,
+            "score": 1
+        }
+    },
+    {
+        "timestamp": "2026-05-02T22:54:41.212157",
+        "metrics": {
+            "step": "EMOTION",
+            "is_correct": true,
+            "score": 1
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:14:28.311529",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 13.14,
+            "cognitive_score": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:15:10.135808",
+        "metrics": {
+            "is_correct": true,
+            "response_time": 10.66,
+            "cognitive_score": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:18:46.374790",
+        "metrics": {
+            "q_id": null,
+            "user_answer": null,
+            "cognitive_score": 0.0,
+            "response_time": 16.99
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:34:42.960367",
+        "metrics": {
+            "q_id": "2-1",
+            "answer": "무관심",
+            "score": 1.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:34:49.479939",
+        "metrics": {
+            "q_id": "2-2",
+            "answer": "혐오",
+            "score": 0.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:34:52.638496",
+        "metrics": {
+            "q_id": "2-3",
+            "answer": "기쁨",
+            "score": 0.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:34:55.238545",
+        "metrics": {
+            "q_id": "2-4",
+            "answer": "환희",
+            "score": 0.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:35:56.867797",
+        "metrics": {
+            "q_id": "2-1",
+            "answer": "슬픔",
+            "score": 0.7,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:36:03.661637",
+        "metrics": {
+            "q_id": "2-2",
+            "answer": "수줍음",
+            "score": 1.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:36:07.307892",
+        "metrics": {
+            "q_id": "2-3",
+            "answer": "기쁨",
+            "score": 0.0,
+            "step": "EMOTION"
+        }
+    },
+    {
+        "timestamp": "2026-05-03T13:36:12.038243",
+        "metrics": {
+            "q_id": "2-4",
+            "answer": "짜증",
+            "score": 0.2,
+            "step": "EMOTION"
+        }
+    }
+]

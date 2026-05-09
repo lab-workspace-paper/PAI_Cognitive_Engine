@@ -1,0 +1,16 @@
+[
+    {
+        "timestamp": "2026-05-02T18:39:58.163121",
+        "metrics": {
+            "total_score": 111.07,
+            "max_possible": 90
+        }
+    },
+    {
+        "timestamp": "2026-05-02T18:56:12.912282",
+        "metrics": {
+            "total_score": 114.91,
+            "max_possible": 90
+        }
+    }
+]
